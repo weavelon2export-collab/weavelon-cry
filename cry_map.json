@@ -1,0 +1,63 @@
+{
+  "v": 1,
+  "updated": "2026-08-31",
+  "note": "Maps Unit-2 planning codes to entries in cry_entries.json. This file is OURS, not the mill's. cry_entries.json is replaced wholesale on every CRY reissue; this file is never overwritten by that process.",
+  "unit2": [
+    {
+      "code": "PV IPL",
+      "cry": "PV IPL",
+      "note": "Woven in Unit-2, order booked under the pending report's Unit-1 section; netted out at the foot of DAILY MSG."
+    },
+    {
+      "code": "NATURAL CRAPE-70(3401)",
+      "cry": "NATURAL CRAPE 70",
+      "note": "Mill confirms 3401, 3801 and NATURAL BIG are the same quality."
+    },
+    {
+      "code": "NATURAL CRAPE-67(3801)",
+      "cry": "NATURAL CRAPE 70",
+      "note": "Same quality as 3401 per mill confirmation."
+    },
+    {
+      "code": "NATURAL BIG",
+      "cry": "NATURAL CRAPE 70",
+      "note": "Same quality as 3401 per mill confirmation."
+    },
+    {
+      "code": "NATURAL SMALL",
+      "cry": "NATURAL SMALL",
+      "note": "CRY entry is Common-unit, 280, widths 2."
+    },
+    {
+      "code": "GAJJI SILK-73(8902)",
+      "cry": "GAJJI SILK 72\"",
+      "note": "OPEN: planning sheet prints reed 80/2, CRY reads 80/5. CRY value used. Confirm with mill.",
+      "flag": "reed_conflict"
+    },
+    {
+      "code": "HO GLASS PLAIN 64",
+      "cry": "GLASS HO PLAIN 64\"",
+      "note": ""
+    },
+    {
+      "code": "GLASS-54(8004)",
+      "cry": "Glass twill 54\" (280)",
+      "note": "GLASS 54 and HO GLASS 54 are the same quality at 280."
+    },
+    {
+      "code": "HO GLASS 54",
+      "cry": "Glass twill 54\" (280)",
+      "note": "Same quality as GLASS-54(8004)."
+    },
+    {
+      "code": "H.O SILK SMALL(2101)",
+      "cry": "ho silk small",
+      "note": "Added to the CRY book on 31/08. Pending stays the two GLASS report lines, 1201 and 1202."
+    },
+    {
+      "code": "HO GLASS SMALL",
+      "cry": "ho silk small",
+      "note": "Same quality as H.O SILK SMALL(2101)."
+    }
+  ]
+}

@@ -1,0 +1,2478 @@
+{
+  "v": 2,
+  "yarns": [
+    {
+      "n": "60/24 sized",
+      "d": 60,
+      "r": 737,
+      "w": 10
+    },
+    {
+      "n": "60/18 sized",
+      "d": 60,
+      "r": 740,
+      "w": 10
+    },
+    {
+      "n": "60/24 1650 tpm",
+      "d": 63,
+      "r": 737,
+      "w": 10
+    },
+    {
+      "n": "60/08 1100 tpm",
+      "d": 60,
+      "r": 780,
+      "w": 10
+    },
+    {
+      "n": "60/24 1100 tpm",
+      "d": 60,
+      "r": 730,
+      "w": 10
+    },
+    {
+      "n": "75/08 1100 tpm",
+      "d": 76,
+      "r": 680,
+      "w": 10
+    },
+    {
+      "n": "80/48 1500 tpm",
+      "d": 92,
+      "r": 220,
+      "w": 10
+    },
+    {
+      "n": "120/30 500 tpm",
+      "d": 122,
+      "r": 455,
+      "w": 10
+    },
+    {
+      "n": "20 nylon jari",
+      "d": 85,
+      "r": 750,
+      "w": 13
+    },
+    {
+      "n": "20 nylon mono",
+      "d": 20,
+      "r": 305,
+      "w": 10
+    },
+    {
+      "n": "20 sd mono",
+      "d": 20,
+      "r": 180,
+      "w": 10
+    },
+    {
+      "n": "20 bright mono",
+      "d": 20,
+      "r": 205,
+      "w": 10
+    },
+    {
+      "n": "20 nylon bright",
+      "d": 20,
+      "r": 325,
+      "w": 10
+    },
+    {
+      "n": "30 vsf",
+      "d": 178,
+      "r": 250,
+      "w": 10
+    },
+    {
+      "n": "20 vsf",
+      "d": 265,
+      "r": 244,
+      "w": 10
+    },
+    {
+      "n": "10 vsf",
+      "d": 535,
+      "r": 234,
+      "w": 10
+    },
+    {
+      "n": "12 vsf",
+      "d": 445,
+      "r": 235,
+      "w": 10
+    },
+    {
+      "n": "40 vsf",
+      "d": 145,
+      "r": 275,
+      "w": 10
+    },
+    {
+      "n": "27 vsf",
+      "d": 200,
+      "r": 242,
+      "w": 10
+    },
+    {
+      "n": "60 syro",
+      "d": 89,
+      "r": 380,
+      "w": 10
+    },
+    {
+      "n": "60 ecovero",
+      "d": 89,
+      "r": 380,
+      "w": 10
+    },
+    {
+      "n": "MX JARI",
+      "d": 110,
+      "r": 330,
+      "w": 13
+    },
+    {
+      "n": "60/08 tpm",
+      "d": 60,
+      "r": 780,
+      "w": 10
+    },
+    {
+      "n": "44/24 NY FDY 650 TPM",
+      "d": 44,
+      "r": 360,
+      "w": 10
+    },
+    {
+      "n": "40 P JARI",
+      "d": 105,
+      "r": 570,
+      "w": 13
+    },
+    {
+      "n": "30 vsf slub",
+      "d": 178,
+      "r": 256,
+      "w": 10
+    },
+    {
+      "n": "30/1 GOLD HT",
+      "d": 178,
+      "r": 243,
+      "w": 10
+    },
+    {
+      "n": "20 brt mono tex",
+      "d": 20,
+      "r": 680,
+      "w": 10
+    },
+    {
+      "n": "20 bright mono tex",
+      "d": 20,
+      "r": 680,
+      "w": 10
+    },
+    {
+      "n": "150/216 him",
+      "d": 155,
+      "r": 127,
+      "w": 10
+    },
+    {
+      "n": "75/72 him",
+      "d": 77,
+      "r": 136,
+      "w": 10
+    },
+    {
+      "n": "27 tiger slub",
+      "d": 197,
+      "r": 177,
+      "w": 10
+    },
+    {
+      "n": "150/216",
+      "d": 155,
+      "r": 150,
+      "w": 10
+    },
+    {
+      "n": "450/864",
+      "d": 455,
+      "r": 150,
+      "w": 10
+    },
+    {
+      "n": "60 vsf",
+      "d": 89,
+      "r": 380,
+      "w": 10
+    },
+    {
+      "n": "20 NYLON MONO SD",
+      "d": 20,
+      "r": 285,
+      "w": 10
+    },
+    {
+      "n": "16 VSF",
+      "d": 335,
+      "r": 236,
+      "w": 10
+    },
+    {
+      "n": "120/30 DULL SIZED",
+      "d": 122,
+      "r": 470,
+      "w": 10
+    },
+    {
+      "n": "30 HT 32 TPI",
+      "d": 178,
+      "r": 280,
+      "w": 10
+    }
+  ],
+  "specs": [
+    {
+      "qual": "Glass twill 54\" (280)",
+      "material": "Viscose",
+      "reed": "reed 96",
+      "pdate": "09-07-2026",
+      "weaving": "0.250",
+      "loomrev": "0",
+      "oh": "0",
+      "sale": "89",
+      "disc": "5.0",
+      "otherinc": "0",
+      "rpm": "700",
+      "widths": "2",
+      "eff": "90",
+      "hrs": "24",
+      "looms": "1",
+      "reedcm": "190",
+      "jat": "JAT810",
+      "qty": "10000",
+      "warp": [
+        {
+          "den": "60",
+          "ql": "60/18 sized",
+          "en": "5300",
+          "wa": "10.0",
+          "pr": "740"
+        }
+      ],
+      "weft": [
+        {
+          "den": "76",
+          "ql": "75/08 1100 tpm",
+          "pk": "74",
+          "wa": "10.0",
+          "pr": "680"
+        }
+      ],
+      "width": "54",
+      "flag": "",
+      "unit": "Unit-2"
+    },
+    {
+      "qual": "Viscose twill 60/08 (280)",
+      "material": "Viscose",
+      "reed": "reed 88",
+      "pdate": "09-07-2026",
+      "weaving": "0.250",
+      "loomrev": "0",
+      "oh": "0",
+      "sale": "80",
+      "disc": "5.0",
+      "otherinc": "0",
+      "rpm": "700",
+      "widths": "2",
+      "eff": "90",
+      "hrs": "24",
+      "looms": "1",
+      "reedcm": "190",
+      "jat": "JAT810",
+      "qty": "10000",
+      "warp": [
+        {
+          "den": "60",
+          "ql": "60/08 tpm",
+          "en": "4312",
+          "wa": "10.0",
+          "pr": "780.0"
+        }
+      ],
+      "weft": [
+        {
+          "den": "75",
+          "ql": "75/08 1100 tpm",
+          "pk": "76",
+          "wa": "10.0",
+          "pr": "680"
+        }
+      ],
+      "width": "50",
+      "flag": "",
+      "unit": "Unit-2"
+    },
+    {
+      "qual": "Glass twill (280 / 50\")",
+      "material": "Viscose",
+      "reed": "reed 96",
+      "pdate": "09-07-2026",
+      "weaving": "0.250",
+      "loomrev": "0",
+      "oh": "0",
+      "sale": "77",
+      "disc": "5.0",
+      "otherinc": "0",
+      "rpm": "700",
+      "widths": "2",
+      "eff": "90",
+      "hrs": "24",
+      "looms": "1",
+      "reedcm": "190",
+      "jat": "JAT810",
+      "qty": "10000",
+      "warp": [
+        {
+          "den": "60",
+          "ql": "60/18 sized",
+          "en": "4900",
+          "wa": "10.0",
+          "pr": "740"
+        }
+      ],
+      "weft": [
+        {
+          "den": "76",
+          "ql": "75/08 1100 tpm",
+          "pk": "74",
+          "wa": "10.0",
+          "pr": "680"
+        }
+      ],
+      "width": "50",
+      "flag": "",
+      "unit": "Unit-2"
+    },
+    {
+      "qual": "Gajji Silk 41 (280)",
+      "material": "Viscose",
+      "reed": "reed 80",
+      "pdate": "27-07-2026",
+      "weaving": "0.250",
+      "loomrev": "0",
+      "oh": "0",
+      "sale": "92.00",
+      "disc": "5.0",
+      "otherinc": "0",
+      "rpm": "750",
+      "widths": "2",
+      "eff": "93",
+      "hrs": "24",
+      "looms": "1",
+      "reedcm": "280",
+      "jat": "JAT910",
+      "qty": "40000",
+      "warp": [
+        {
+          "den": "60",
+          "ql": "60/24 sized",
+          "en": "8320",
+          "wa": "10.0",
+          "pr": "737"
+        }
+      ],
+      "weft": [
+        {
+          "den": "89",
+          "ql": "60 ecovero",
+          "pk": "76",
+          "wa": "10.0",
+          "pr": "380"
+        }
+      ],
+      "width": "41",
+      "flag": "",
+      "unit": "Unit-2"
+    },
+    {
+      "qual": "Viscose twill 75/08 (280)",
+      "material": "Viscose",
+      "reed": "reed 88",
+      "pdate": "09-07-2026",
+      "weaving": "0.250",
+      "loomrev": "0",
+      "oh": "0",
+      "sale": "80",
+      "disc": "5.0",
+      "otherinc": "0",
+      "rpm": "700",
+      "widths": "2",
+      "eff": "90",
+      "hrs": "24",
+      "looms": "1",
+      "reedcm": "190",
+      "jat": "JAT810",
+      "qty": "10000",
+      "warp": [
+        {
+          "den": "75",
+          "ql": "75/08 1100tpm",
+          "en": "4312",
+          "wa": "10.0",
+          "pr": "680"
+        }
+      ],
+      "weft": [
+        {
+          "den": "75",
+          "ql": "75/08 1100 tpm",
+          "pk": "76",
+          "wa": "10.0",
+          "pr": "680"
+        }
+      ],
+      "width": "50",
+      "flag": "",
+      "unit": "Unit-2"
+    },
+    {
+      "qual": "Silk Moss 54 (280)",
+      "material": "Other",
+      "reed": "reed 84",
+      "pdate": "18-07-2026",
+      "weaving": "0.250",
+      "loomrev": "0",
+      "oh": "0",
+      "sale": "80.00",
+      "disc": "3.0",
+      "otherinc": "0",
+      "rpm": "650",
+      "widths": "2",
+      "eff": "92",
+      "hrs": "24",
+      "looms": "1",
+      "reedcm": "280",
+      "jat": "JAT910",
+      "qty": "40000",
+      "warp": [
+        {
+          "den": "44",
+          "ql": "44/24 NY FDY 650 TPM",
+          "en": "4452",
+          "wa": "10.0",
+          "pr": "360.0"
+        }
+      ],
+      "weft": [
+        {
+          "den": "105",
+          "ql": "40 P JARI",
+          "pk": "84",
+          "wa": "13.0",
+          "pr": "570.0"
+        }
+      ],
+      "width": "54",
+      "flag": "",
+      "unit": "Unit-2"
+    },
+    {
+      "qual": "Gajji Silk 49 (280)",
+      "material": "Viscose",
+      "reed": "reed 80",
+      "pdate": "29-07-2026",
+      "weaving": "0.250",
+      "loomrev": "0",
+      "oh": "0",
+      "sale": "102.00",
+      "disc": "5.0",
+      "otherinc": "0",
+      "rpm": "750",
+      "widths": "2",
+      "eff": "93",
+      "hrs": "24",
+      "looms": "1",
+      "reedcm": "280",
+      "jat": "JAT910",
+      "qty": "40000",
+      "warp": [
+        {
+          "den": "60",
+          "ql": "60/24 sized",
+          "en": "9980",
+          "wa": "10.0",
+          "pr": "737"
+        }
+      ],
+      "weft": [
+        {
+          "den": "89",
+          "ql": "60 ecovero",
+          "pk": "76",
+          "wa": "10.0",
+          "pr": "380"
+        }
+      ],
+      "width": "49",
+      "flag": "",
+      "unit": "Unit-2"
+    },
+    {
+      "qual": "glass twill 54\" (unit-1) · 88",
+      "material": "Viscose",
+      "reed": "reed 88",
+      "pdate": "02-08-2026",
+      "weaving": "0.150",
+      "loomrev": "0",
+      "oh": "0",
+      "sale": "89.00",
+      "disc": "5.0",
+      "otherinc": "0",
+      "rpm": "700",
+      "widths": "1",
+      "eff": "90",
+      "hrs": "24",
+      "looms": "1",
+      "reedcm": "190",
+      "jat": "JAT810",
+      "qty": "1000",
+      "warp": [
+        {
+          "den": "60",
+          "ql": "60/18 sized",
+          "en": "5280",
+          "wa": "10.0",
+          "pr": "740"
+        }
+      ],
+      "weft": [
+        {
+          "den": "76",
+          "ql": "75/08 1100 tpm",
+          "pk": "74",
+          "wa": "10.0",
+          "pr": "680"
+        }
+      ],
+      "flag": "",
+      "width": "54",
+      "unit": "Unit-1"
+    },
+    {
+      "qual": "Salsha Butti 54\" · 104",
+      "material": "Other",
+      "reed": "reed 104",
+      "pdate": "08-07-26",
+      "weaving": "0.250",
+      "loomrev": "0",
+      "oh": "0",
+      "sale": "62",
+      "disc": "3.0",
+      "otherinc": "0",
+      "rpm": "700",
+      "widths": "2",
+      "eff": "90",
+      "hrs": "24",
+      "looms": "1",
+      "reedcm": "190",
+      "jat": "JAT810",
+      "qty": "20000",
+      "warp": [
+        {
+          "den": "20",
+          "ql": "20 NYLON MONO",
+          "en": "5960",
+          "wa": "10.0",
+          "pr": "305"
+        }
+      ],
+      "weft": [
+        {
+          "den": "20",
+          "ql": "20 NYLON MONO",
+          "pk": "43",
+          "wa": "10.0",
+          "pr": "305"
+        },
+        {
+          "den": "85",
+          "ql": "20 NYLON JARI",
+          "pk": "43",
+          "wa": "13.0",
+          "pr": "750"
+        },
+        {
+          "den": "105",
+          "ql": "MX JARI",
+          "pk": "11",
+          "wa": "13.0",
+          "pr": "330"
+        }
+      ],
+      "width": "54",
+      "flag": "new",
+      "unit": "Unit-2"
+    },
+    {
+      "qual": "Viscose twill 60/08 (190)",
+      "material": "Viscose",
+      "reed": "reed 88",
+      "pdate": "09-07-2026",
+      "weaving": "0.250",
+      "loomrev": "0",
+      "oh": "0",
+      "sale": "80",
+      "disc": "5.0",
+      "otherinc": "0",
+      "rpm": "950",
+      "widths": "1",
+      "eff": "90",
+      "hrs": "24",
+      "looms": "1",
+      "reedcm": "190",
+      "jat": "JAT810",
+      "qty": "10000",
+      "warp": [
+        {
+          "den": "60",
+          "ql": "60/08 tpm",
+          "en": "4312",
+          "wa": "10.0",
+          "pr": "780.0"
+        }
+      ],
+      "weft": [
+        {
+          "den": "75",
+          "ql": "75/08 1100 tpm",
+          "pk": "76",
+          "wa": "10.0",
+          "pr": "680"
+        }
+      ],
+      "width": "50",
+      "flag": "",
+      "unit": "Unit-2"
+    },
+    {
+      "qual": "Salsha Butti 72 · 96",
+      "material": "Other",
+      "reed": "reed 96",
+      "pdate": "13-07-2026",
+      "weaving": "0.250",
+      "loomrev": "0",
+      "oh": "0",
+      "sale": "70",
+      "disc": "3.0",
+      "otherinc": "0",
+      "rpm": "900",
+      "widths": "1",
+      "eff": "90",
+      "hrs": "24",
+      "looms": "1",
+      "reedcm": "190",
+      "jat": "JAT910",
+      "qty": "50000",
+      "warp": [
+        {
+          "den": "20",
+          "ql": "20 nylon mono",
+          "en": "8300",
+          "wa": "10.0",
+          "pr": "305"
+        }
+      ],
+      "weft": [
+        {
+          "den": "20",
+          "ql": "20 nylon mono",
+          "pk": "43",
+          "wa": "10.0",
+          "pr": "305"
+        },
+        {
+          "den": "85",
+          "ql": "20 nylon jari",
+          "pk": "43",
+          "wa": "13.0",
+          "pr": "750"
+        },
+        {
+          "den": "110",
+          "ql": "MX JARI",
+          "pk": "11",
+          "wa": "13.0",
+          "pr": "330"
+        }
+      ],
+      "width": "72",
+      "flag": "",
+      "unit": "Unit-2"
+    },
+    {
+      "qual": "tissue slub satin",
+      "material": "Viscose",
+      "width": "64",
+      "reed": "80/5",
+      "pdate": "10-08-2026",
+      "weaving": "0.25",
+      "loomrev": "0",
+      "oh": "0",
+      "sale": "136",
+      "disc": "5",
+      "otherinc": "0",
+      "rpm": "900",
+      "widths": "1",
+      "eff": "90",
+      "hrs": "24",
+      "looms": "1",
+      "reedcm": "190",
+      "jat": "JAT810",
+      "qty": "10000",
+      "warp": [
+        {
+          "den": "60",
+          "ql": "60/24 sized",
+          "en": "12920",
+          "wa": "10",
+          "pr": "737"
+        }
+      ],
+      "weft": [
+        {
+          "den": "178",
+          "ql": "30 vsf slub",
+          "pk": "34",
+          "wa": "10",
+          "pr": "256.0"
+        },
+        {
+          "den": "85",
+          "ql": "20 nylon jari",
+          "pk": "34",
+          "wa": "13",
+          "pr": "750"
+        }
+      ],
+      "flag": "new",
+      "unit": "Unit-2"
+    },
+    {
+      "qual": "Gajji Silk 64 (190)",
+      "material": "Viscose",
+      "reed": "reed 80",
+      "pdate": "18-07-2026",
+      "weaving": "0.250",
+      "loomrev": "0",
+      "oh": "0",
+      "sale": "128.00",
+      "disc": "5.0",
+      "otherinc": "0",
+      "rpm": "1000",
+      "widths": "1",
+      "eff": "95",
+      "hrs": "24",
+      "looms": "1",
+      "reedcm": "190",
+      "jat": "JAT910",
+      "qty": "40000",
+      "warp": [
+        {
+          "den": "60",
+          "ql": "60/24 sized",
+          "en": "12980",
+          "wa": "10.0",
+          "pr": "737"
+        }
+      ],
+      "weft": [
+        {
+          "den": "89",
+          "ql": "60 ecovero",
+          "pk": "76",
+          "wa": "10.0",
+          "pr": "380"
+        }
+      ],
+      "width": "64",
+      "flag": "",
+      "unit": "Unit-2"
+    },
+    {
+      "qual": "glass twill 50\" (unit-1) · 88",
+      "material": "Viscose",
+      "reed": "reed 88",
+      "pdate": "02-08-2026",
+      "weaving": "0.150",
+      "loomrev": "0",
+      "oh": "0",
+      "sale": "77",
+      "disc": "5.0",
+      "otherinc": "0",
+      "rpm": "650",
+      "widths": "1",
+      "eff": "90",
+      "hrs": "24",
+      "looms": "1",
+      "reedcm": "190",
+      "jat": "JAT810",
+      "qty": "10000",
+      "warp": [
+        {
+          "den": "60",
+          "ql": "60/18 sized",
+          "en": "4900",
+          "wa": "10.0",
+          "pr": "740"
+        }
+      ],
+      "weft": [
+        {
+          "den": "77",
+          "ql": "75/08 1100 tpm",
+          "pk": "74",
+          "wa": "10.0",
+          "pr": "680"
+        }
+      ],
+      "flag": "",
+      "width": "50",
+      "unit": "Unit-1"
+    },
+    {
+      "qual": "Silk Moss (190)",
+      "material": "Other",
+      "reed": "reed 84",
+      "pdate": "18-07-2026",
+      "weaving": "0.250",
+      "loomrev": "0",
+      "oh": "0",
+      "sale": "80",
+      "disc": "3.0",
+      "otherinc": "0",
+      "rpm": "900",
+      "widths": "1",
+      "eff": "95",
+      "hrs": "24",
+      "looms": "1",
+      "reedcm": "190",
+      "jat": "JAT910",
+      "qty": "40000",
+      "warp": [
+        {
+          "den": "44",
+          "ql": "44/24 NY FDY 650 TPM",
+          "en": "4452",
+          "wa": "10.0",
+          "pr": "360.0"
+        }
+      ],
+      "weft": [
+        {
+          "den": "105",
+          "ql": "40 P JARI",
+          "pk": "84",
+          "wa": "13.0",
+          "pr": "570.0"
+        }
+      ],
+      "width": "54",
+      "flag": "",
+      "unit": "Unit-2"
+    },
+    {
+      "qual": "Viscose twill 75/08 (190)",
+      "material": "Viscose",
+      "reed": "reed 88",
+      "pdate": "09-07-2026",
+      "weaving": "0.250",
+      "loomrev": "0",
+      "oh": "0",
+      "sale": "80",
+      "disc": "5.0",
+      "otherinc": "0",
+      "rpm": "950",
+      "widths": "1",
+      "eff": "90",
+      "hrs": "24",
+      "looms": "1",
+      "reedcm": "190",
+      "jat": "JAT810",
+      "qty": "10000",
+      "warp": [
+        {
+          "den": "75",
+          "ql": "75/08 1100tpm",
+          "en": "4312",
+          "wa": "10.0",
+          "pr": "680"
+        }
+      ],
+      "weft": [
+        {
+          "den": "75",
+          "ql": "75/08 1100 tpm",
+          "pk": "76",
+          "wa": "10.0",
+          "pr": "680"
+        }
+      ],
+      "width": "50",
+      "flag": "new",
+      "unit": "Unit-2"
+    },
+    {
+      "qual": "Viscose Twill 54 (280)",
+      "material": "Viscose",
+      "reed": "reed 88",
+      "pdate": "18-07-2026",
+      "weaving": "0.250",
+      "loomrev": "0",
+      "oh": "0",
+      "sale": "90",
+      "disc": "5.0",
+      "otherinc": "0",
+      "rpm": "650",
+      "widths": "2",
+      "eff": "90",
+      "hrs": "24",
+      "looms": "1",
+      "reedcm": "280",
+      "jat": "JAT910",
+      "qty": "40000",
+      "warp": [
+        {
+          "den": "76",
+          "ql": "75/08 1100 tpm",
+          "en": "4650",
+          "wa": "10.0",
+          "pr": "680"
+        }
+      ],
+      "weft": [
+        {
+          "den": "76",
+          "ql": "75/08 1100 tpm",
+          "pk": "80",
+          "wa": "10.0",
+          "pr": "680"
+        }
+      ],
+      "width": "54",
+      "flag": "",
+      "unit": "Unit-2"
+    },
+    {
+      "qual": "Gajji Silk 49 (190)",
+      "material": "Viscose",
+      "reed": "reed 80",
+      "pdate": "29-07-2026",
+      "weaving": "0.250",
+      "loomrev": "0",
+      "oh": "0",
+      "sale": "102.00",
+      "disc": "5.0",
+      "otherinc": "0",
+      "rpm": "1000",
+      "widths": "1",
+      "eff": "93",
+      "hrs": "24",
+      "looms": "1",
+      "reedcm": "190",
+      "jat": "JAT910",
+      "qty": "40000",
+      "warp": [
+        {
+          "den": "60",
+          "ql": "60/24 sized",
+          "en": "9980",
+          "wa": "10.0",
+          "pr": "737"
+        }
+      ],
+      "weft": [
+        {
+          "den": "89",
+          "ql": "60 ecovero",
+          "pk": "76",
+          "wa": "10.0",
+          "pr": "380"
+        }
+      ],
+      "width": "49",
+      "flag": "",
+      "unit": "Unit-2"
+    },
+    {
+      "qual": "Rangila Twill 54 (280)",
+      "material": "Other",
+      "reed": "reed 76",
+      "pdate": "18-07-2026",
+      "weaving": "0.250",
+      "loomrev": "0",
+      "oh": "0",
+      "sale": "71.00",
+      "disc": "3.0",
+      "otherinc": "0",
+      "rpm": "650",
+      "widths": "2",
+      "eff": "90",
+      "hrs": "24",
+      "looms": "1",
+      "reedcm": "190",
+      "jat": "JAT910",
+      "qty": "1500000",
+      "warp": [
+        {
+          "den": "92",
+          "ql": "80/48 1500 tpm",
+          "en": "8368",
+          "wa": "10.0",
+          "pr": "220"
+        }
+      ],
+      "weft": [
+        {
+          "den": "122",
+          "ql": "120/30 500 tpm",
+          "pk": "68",
+          "wa": "10.0",
+          "pr": "455"
+        }
+      ],
+      "width": "54",
+      "flag": "",
+      "unit": "Unit-2"
+    },
+    {
+      "qual": "Salsha Butti 56\" · 104",
+      "material": "Other",
+      "reed": "reed 104",
+      "pdate": "08-07-26",
+      "weaving": "0.250",
+      "loomrev": "0",
+      "oh": "0",
+      "sale": "58",
+      "disc": "3.0",
+      "otherinc": "0",
+      "rpm": "950",
+      "widths": "1",
+      "eff": "90",
+      "hrs": "24",
+      "looms": "1",
+      "reedcm": "190",
+      "jat": "JAT810",
+      "qty": "20000",
+      "warp": [
+        {
+          "den": "20",
+          "ql": "20 NYLON MONO",
+          "en": "6448",
+          "wa": "10.0",
+          "pr": "305"
+        }
+      ],
+      "weft": [
+        {
+          "den": "20",
+          "ql": "20 NYLON MONO",
+          "pk": "43",
+          "wa": "10.0",
+          "pr": "305"
+        },
+        {
+          "den": "85",
+          "ql": "20 NYLON JARI",
+          "pk": "43",
+          "wa": "13.0",
+          "pr": "750"
+        },
+        {
+          "den": "105",
+          "ql": "MX JARI",
+          "pk": "11",
+          "wa": "13.0",
+          "pr": "330"
+        }
+      ],
+      "width": "56",
+      "flag": "",
+      "unit": "Unit-2"
+    },
+    {
+      "qual": "Gajji Silk 49 (unit-1)",
+      "material": "Viscose",
+      "reed": "reed 80",
+      "pdate": "29-07-2026",
+      "weaving": "0.250",
+      "loomrev": "0",
+      "oh": "0",
+      "sale": "102.00",
+      "disc": "5.0",
+      "otherinc": "0",
+      "rpm": "750",
+      "widths": "1",
+      "eff": "93",
+      "hrs": "24",
+      "looms": "1",
+      "reedcm": "190",
+      "jat": "JAT910",
+      "qty": "40000",
+      "warp": [
+        {
+          "den": "60",
+          "ql": "60/24 sized",
+          "en": "9980",
+          "wa": "10.0",
+          "pr": "737"
+        }
+      ],
+      "weft": [
+        {
+          "den": "89",
+          "ql": "60 ecovero",
+          "pk": "76",
+          "wa": "10.0",
+          "pr": "380"
+        }
+      ],
+      "width": "49",
+      "flag": "",
+      "unit": "Unit-1"
+    },
+    {
+      "qual": "Gajji Silk 54 (190)",
+      "material": "Viscose",
+      "reed": "reed 80",
+      "pdate": "18-07-2026",
+      "weaving": "0.250",
+      "loomrev": "0",
+      "oh": "0",
+      "sale": "110.00",
+      "disc": "5.0",
+      "otherinc": "0",
+      "rpm": "1000",
+      "widths": "1",
+      "eff": "90",
+      "hrs": "24",
+      "looms": "1",
+      "reedcm": "190",
+      "jat": "JAT910",
+      "qty": "40000",
+      "warp": [
+        {
+          "den": "60",
+          "ql": "60/24 sized",
+          "en": "10960",
+          "wa": "10.0",
+          "pr": "737"
+        }
+      ],
+      "weft": [
+        {
+          "den": "89",
+          "ql": "60 ecovero",
+          "pk": "80",
+          "wa": "10.0",
+          "pr": "380"
+        }
+      ],
+      "width": "54",
+      "flag": "",
+      "unit": "Unit-2"
+    },
+    {
+      "qual": "Rangila Twill 54 (190)",
+      "material": "Other",
+      "reed": "reed 76",
+      "pdate": "18-07-2026",
+      "weaving": "0.250",
+      "loomrev": "0",
+      "oh": "0",
+      "sale": "71.00",
+      "disc": "3.0",
+      "otherinc": "0",
+      "rpm": "900",
+      "widths": "1",
+      "eff": "90",
+      "hrs": "24",
+      "looms": "1",
+      "reedcm": "190",
+      "jat": "JAT910",
+      "qty": "1500000",
+      "warp": [
+        {
+          "den": "92",
+          "ql": "80/48 1500 tpm",
+          "en": "8368",
+          "wa": "10.0",
+          "pr": "220"
+        }
+      ],
+      "weft": [
+        {
+          "den": "122",
+          "ql": "120/30 500 tpm",
+          "pk": "68",
+          "wa": "10.0",
+          "pr": "455"
+        }
+      ],
+      "width": "54",
+      "flag": "",
+      "unit": "Unit-2"
+    },
+    {
+      "qual": "salsha 54\" (unit-1) · 88",
+      "material": "Other",
+      "reed": "reed 88",
+      "pdate": "02-08-2026",
+      "weaving": "0.150",
+      "loomrev": "0",
+      "oh": "0",
+      "sale": "44",
+      "disc": "3.0",
+      "otherinc": "0",
+      "rpm": "630",
+      "widths": "1",
+      "eff": "90",
+      "hrs": "24",
+      "looms": "1",
+      "reedcm": "190",
+      "jat": "JAT810",
+      "qty": "1000",
+      "warp": [
+        {
+          "den": "20",
+          "ql": "20 nylon mono",
+          "en": "6900",
+          "wa": "10.0",
+          "pr": "305"
+        }
+      ],
+      "weft": [
+        {
+          "den": "20",
+          "ql": "20 nylon mono",
+          "pk": "40",
+          "wa": "10.0",
+          "pr": "305"
+        },
+        {
+          "den": "87",
+          "ql": "20 nylon jari",
+          "pk": "40",
+          "wa": "13.0",
+          "pr": "750"
+        }
+      ],
+      "flag": "",
+      "width": "57",
+      "unit": "Unit-1"
+    },
+    {
+      "qual": "glass plain (unit-1) 54\" · 88",
+      "material": "Viscose",
+      "reed": "reed 88",
+      "pdate": "02-08-2026",
+      "weaving": "0.150",
+      "loomrev": "0",
+      "oh": "0",
+      "sale": "70",
+      "disc": "5.0",
+      "otherinc": "0",
+      "rpm": "680",
+      "widths": "1",
+      "eff": "90",
+      "hrs": "24",
+      "looms": "1",
+      "reedcm": "190",
+      "jat": "JAT810",
+      "qty": "10000",
+      "warp": [
+        {
+          "den": "60",
+          "ql": "60/24 sized",
+          "en": "4900",
+          "wa": "10.0",
+          "pr": "737"
+        }
+      ],
+      "weft": [
+        {
+          "den": "60",
+          "ql": "60/08 1100 tpm",
+          "pk": "80",
+          "wa": "10.0",
+          "pr": "780"
+        }
+      ],
+      "flag": "new",
+      "width": "54",
+      "unit": "Unit-1"
+    },
+    {
+      "qual": "Rangila Twill · 88",
+      "material": "Other",
+      "reed": "reed 88",
+      "pdate": "10-07-26",
+      "weaving": "0.250",
+      "loomrev": "0",
+      "oh": "0",
+      "sale": "71",
+      "disc": "3.0",
+      "otherinc": "0",
+      "rpm": "1000",
+      "widths": "1",
+      "eff": "90",
+      "hrs": "24",
+      "looms": "1",
+      "reedcm": "190",
+      "jat": "JAT910",
+      "qty": "20000",
+      "warp": [
+        {
+          "den": "87",
+          "ql": "80/48 1500 tpm",
+          "en": "8112",
+          "wa": "10.0",
+          "pr": "220"
+        }
+      ],
+      "weft": [
+        {
+          "den": "122",
+          "ql": "120/30 500 tpm",
+          "pk": "74",
+          "wa": "10.0",
+          "pr": "455"
+        }
+      ],
+      "width": "65",
+      "flag": "",
+      "unit": "Unit-2"
+    },
+    {
+      "qual": "PXP SATIN CHIFFON (unit-1)",
+      "material": "Other",
+      "width": "72",
+      "reed": "80/5",
+      "pdate": "10-08-2026",
+      "qty": "10000",
+      "weaving": "0.15",
+      "sale": "47",
+      "disc": "3",
+      "otherinc": "0",
+      "loomrev": "0",
+      "oh": "0",
+      "rpm": "700",
+      "widths": "1",
+      "eff": "90",
+      "hrs": "24",
+      "looms": "1",
+      "reedcm": "190",
+      "jat": "JAT810",
+      "warp": [
+        {
+          "den": "20",
+          "ql": "20 bright mono",
+          "en": "14520",
+          "wa": "10",
+          "pr": "205"
+        }
+      ],
+      "weft": [
+        {
+          "den": "178",
+          "ql": "30/1 GOLD HT",
+          "pk": "64",
+          "wa": "10",
+          "pr": "243.0"
+        }
+      ],
+      "flag": "new",
+      "unit": "Unit-1"
+    },
+    {
+      "qual": "Salsha Big 72\" · 104",
+      "material": "Other",
+      "width": "72",
+      "reed": "reed 104",
+      "pdate": "08-07-26",
+      "weaving": "0.250",
+      "loomrev": "0",
+      "oh": "0",
+      "sale": "58",
+      "disc": "3.0",
+      "otherinc": "0",
+      "rpm": "950",
+      "widths": "1",
+      "eff": "90",
+      "hrs": "24",
+      "looms": "1",
+      "reedcm": "190",
+      "jat": "JAT810",
+      "qty": "20000",
+      "warp": [
+        {
+          "den": "20",
+          "ql": "20 NYLON MONO",
+          "en": "8112",
+          "wa": "10.0",
+          "pr": "305"
+        }
+      ],
+      "weft": [
+        {
+          "den": "20",
+          "ql": "20 NYLON MONO",
+          "pk": "40",
+          "wa": "10.0",
+          "pr": "305"
+        },
+        {
+          "den": "85",
+          "ql": "20 NYLON JARI",
+          "pk": "40",
+          "wa": "13.0",
+          "pr": "750"
+        }
+      ],
+      "flag": "",
+      "unit": "Unit-2"
+    },
+    {
+      "qual": "vamika (unit-1) · 88",
+      "material": "Other",
+      "reed": "reed 88",
+      "pdate": "02-08-2026",
+      "weaving": "0.150",
+      "loomrev": "0",
+      "oh": "0",
+      "sale": "34.50",
+      "disc": "3.0",
+      "otherinc": "0",
+      "rpm": "760",
+      "widths": "1",
+      "eff": "90",
+      "hrs": "24",
+      "looms": "1",
+      "reedcm": "190",
+      "jat": "JAT810",
+      "qty": "1000",
+      "warp": [
+        {
+          "den": "20",
+          "ql": "20 brt mono tex",
+          "en": "5400",
+          "wa": "10.0",
+          "pr": "680.0"
+        }
+      ],
+      "weft": [
+        {
+          "den": "20",
+          "ql": "20 bright mono tex",
+          "pk": "84",
+          "wa": "10.0",
+          "pr": "680.0"
+        }
+      ],
+      "flag": "",
+      "width": "55",
+      "unit": "Unit-1"
+    },
+    {
+      "qual": "ceramic satin (unit-1) · 88",
+      "material": "Other",
+      "width": "64",
+      "reed": "reed 88",
+      "pdate": "02-08-2026",
+      "weaving": "0.150",
+      "loomrev": "0",
+      "oh": "0",
+      "sale": "32",
+      "disc": "3.0",
+      "otherinc": "0",
+      "rpm": "780",
+      "widths": "1",
+      "eff": "90",
+      "hrs": "24",
+      "looms": "1",
+      "reedcm": "190",
+      "jat": "JAT810",
+      "qty": "1000",
+      "warp": [
+        {
+          "den": "20",
+          "ql": "20 bright mono",
+          "en": "14400",
+          "wa": "10.0",
+          "pr": "205"
+        }
+      ],
+      "weft": [
+        {
+          "den": "155",
+          "ql": "150/216 him",
+          "pk": "64",
+          "wa": "10.0",
+          "pr": "127.0"
+        }
+      ],
+      "flag": "",
+      "unit": "Unit-1"
+    },
+    {
+      "qual": "coral pv (unit-1) · 80",
+      "material": "Other",
+      "reed": "reed 80",
+      "pdate": "02-08-2026",
+      "weaving": "0.150",
+      "loomrev": "0",
+      "oh": "0",
+      "sale": "41.00",
+      "disc": "3.0",
+      "otherinc": "0",
+      "rpm": "780",
+      "widths": "1",
+      "eff": "90",
+      "hrs": "24",
+      "looms": "1",
+      "reedcm": "190",
+      "jat": "JAT810",
+      "qty": "10000",
+      "warp": [
+        {
+          "den": "20",
+          "ql": "20 sd mono",
+          "en": "8350",
+          "wa": "10.0",
+          "pr": "180"
+        }
+      ],
+      "weft": [
+        {
+          "den": "89",
+          "ql": "60 syro",
+          "pk": "78",
+          "wa": "10.0",
+          "pr": "380"
+        }
+      ],
+      "flag": "new",
+      "width": "68",
+      "unit": "Unit-1"
+    },
+    {
+      "qual": "Salsha 54\" · 96",
+      "material": "Other",
+      "width": "54",
+      "reed": "reed 96",
+      "pdate": "08-07-26",
+      "qty": "20000",
+      "weaving": "0.250",
+      "sale": "47",
+      "disc": "3.0",
+      "otherinc": "0",
+      "loomrev": "0",
+      "oh": "0",
+      "rpm": "950",
+      "widths": "1",
+      "eff": "90",
+      "hrs": "24",
+      "looms": "1",
+      "reedcm": "190",
+      "jat": "JAT810",
+      "warp": [
+        {
+          "den": "20",
+          "ql": "20 NYLON MONO",
+          "en": "5960",
+          "wa": "10.0",
+          "pr": "305"
+        }
+      ],
+      "weft": [
+        {
+          "den": "20",
+          "ql": "20 NYLON MONO",
+          "pk": "40",
+          "wa": "10.0",
+          "pr": "305"
+        },
+        {
+          "den": "85",
+          "ql": "20 NYLON JARI",
+          "pk": "40",
+          "wa": "13.0",
+          "pr": "750"
+        }
+      ],
+      "flag": "",
+      "unit": "Unit-2"
+    },
+    {
+      "qual": "biscuit slub (unit-1) · 56",
+      "material": "Other",
+      "reed": "reed 56",
+      "pdate": "03-08-2026",
+      "weaving": "0.150",
+      "loomrev": "0",
+      "oh": "0",
+      "sale": "34.00",
+      "disc": "3.0",
+      "otherinc": "0",
+      "rpm": "800",
+      "widths": "1",
+      "eff": "90",
+      "hrs": "24",
+      "looms": "1",
+      "reedcm": "190",
+      "jat": "JAT810",
+      "qty": "1000",
+      "warp": [
+        {
+          "den": "77",
+          "ql": "75/72 him",
+          "en": "7150",
+          "wa": "10.0",
+          "pr": "136.0"
+        }
+      ],
+      "weft": [
+        {
+          "den": "197",
+          "ql": "27 tiger slub",
+          "pk": "53",
+          "wa": "10.0",
+          "pr": "177.0"
+        }
+      ],
+      "flag": "new",
+      "width": "63",
+      "unit": "Unit-1"
+    },
+    {
+      "qual": "mal satin (unit-1) · 88",
+      "material": "Other",
+      "reed": "reed 88",
+      "pdate": "03-08-2026",
+      "weaving": "0.150",
+      "loomrev": "0",
+      "oh": "0",
+      "sale": "40.00",
+      "disc": "3.0",
+      "otherinc": "0",
+      "rpm": "750",
+      "widths": "1",
+      "eff": "90",
+      "hrs": "24",
+      "looms": "1",
+      "reedcm": "190",
+      "jat": "JAT810",
+      "qty": "10000",
+      "warp": [
+        {
+          "den": "20",
+          "ql": "20 bright mono",
+          "en": "14400",
+          "wa": "10.0",
+          "pr": "205"
+        }
+      ],
+      "weft": [
+        {
+          "den": "89",
+          "ql": "60 syro",
+          "pk": "72",
+          "wa": "10.0",
+          "pr": "380"
+        }
+      ],
+      "flag": "new",
+      "width": "64",
+      "unit": "Unit-1"
+    },
+    {
+      "qual": "Vatican PXP · 80(unit-1)",
+      "material": "Other",
+      "width": "64",
+      "reed": "reed 80",
+      "pdate": "28TH JULY 2026",
+      "qty": "10000",
+      "weaving": "0.150",
+      "sale": "28",
+      "disc": "3.0",
+      "otherinc": "0",
+      "loomrev": "0",
+      "oh": "0",
+      "rpm": "750",
+      "widths": "1",
+      "eff": "90",
+      "hrs": "24",
+      "looms": "1",
+      "reedcm": "190",
+      "jat": "JAT810",
+      "warp": [
+        {
+          "den": "20",
+          "ql": "20 sd mono",
+          "en": "7620",
+          "wa": "10.0",
+          "pr": "180"
+        }
+      ],
+      "weft": [
+        {
+          "den": "155",
+          "ql": "150/216",
+          "pk": "19",
+          "wa": "10.0",
+          "pr": "150.0"
+        },
+        {
+          "den": "455",
+          "ql": "450/864",
+          "pk": "26",
+          "wa": "10.0",
+          "pr": "150.0"
+        }
+      ],
+      "flag": "new",
+      "unit": "Unit-1"
+    },
+    {
+      "qual": "Mal Chanderi 64 · 80(unit-1)",
+      "material": "Other",
+      "width": "64",
+      "reed": "reed 80",
+      "pdate": "10-07-26",
+      "weaving": "0.150",
+      "loomrev": "0",
+      "oh": "0",
+      "sale": "33.5",
+      "disc": "3.0",
+      "otherinc": "0",
+      "rpm": "800",
+      "widths": "1",
+      "eff": "90",
+      "hrs": "24",
+      "looms": "1",
+      "reedcm": "190",
+      "jat": "JAT810",
+      "qty": "20000",
+      "warp": [
+        {
+          "den": "20",
+          "ql": "20 sd mono",
+          "en": "7680",
+          "wa": "10.0",
+          "pr": "180"
+        }
+      ],
+      "weft": [
+        {
+          "den": "89",
+          "ql": "60 vsf",
+          "pk": "72",
+          "wa": "10.0",
+          "pr": "380.0"
+        }
+      ],
+      "flag": "",
+      "unit": "Unit-1"
+    },
+    {
+      "qual": "Rangila · 88",
+      "material": "Other",
+      "reed": "reed 88",
+      "pdate": "10-07-26",
+      "weaving": "0.250",
+      "loomrev": "0",
+      "oh": "0",
+      "sale": "65.00",
+      "disc": "3.0",
+      "otherinc": "0",
+      "rpm": "950",
+      "widths": "1",
+      "eff": "90",
+      "hrs": "24",
+      "looms": "1",
+      "reedcm": "190",
+      "jat": "JAT810",
+      "qty": "20000",
+      "warp": [
+        {
+          "den": "87",
+          "ql": "80/48 1500 tpm",
+          "en": "7980",
+          "wa": "10.0",
+          "pr": "220"
+        }
+      ],
+      "weft": [
+        {
+          "den": "122",
+          "ql": "120/30 500 tpm",
+          "pk": "66",
+          "wa": "10.0",
+          "pr": "455"
+        }
+      ],
+      "width": "65",
+      "flag": "",
+      "unit": "Unit-2"
+    },
+    {
+      "qual": "Tissue Big 64 · 88",
+      "material": "Viscose",
+      "reed": "reed 88",
+      "pdate": "18-07-2026",
+      "weaving": "0.250",
+      "loomrev": "0",
+      "oh": "0",
+      "sale": "86",
+      "disc": "5.0",
+      "otherinc": "0",
+      "rpm": "900",
+      "widths": "1",
+      "eff": "95",
+      "hrs": "24",
+      "looms": "1",
+      "reedcm": "190",
+      "jat": "JAT910",
+      "qty": "40000",
+      "warp": [
+        {
+          "den": "60",
+          "ql": "60/24 sized",
+          "en": "5728",
+          "wa": "10.0",
+          "pr": "737"
+        }
+      ],
+      "weft": [
+        {
+          "den": "60",
+          "ql": "60/24 1100 tpm",
+          "pk": "37",
+          "wa": "10.0",
+          "pr": "730"
+        },
+        {
+          "den": "85",
+          "ql": "20 nylon jari",
+          "pk": "37",
+          "wa": "13.0",
+          "pr": "750"
+        }
+      ],
+      "width": "64",
+      "flag": "new",
+      "unit": "Unit-2"
+    },
+    {
+      "qual": "Vatican 64 · 80(unit-1)",
+      "material": "Other",
+      "reed": "reed 80",
+      "pdate": "18-07-2026",
+      "weaving": "0.150",
+      "loomrev": "0",
+      "oh": "0",
+      "sale": "42",
+      "disc": "3.0",
+      "otherinc": "0",
+      "rpm": "750",
+      "widths": "1",
+      "eff": "90",
+      "hrs": "24",
+      "looms": "1",
+      "reedcm": "190",
+      "jat": "JAT910",
+      "qty": "100000",
+      "warp": [
+        {
+          "den": "20",
+          "ql": "20 sd mono",
+          "en": "6400",
+          "wa": "10.0",
+          "pr": "180"
+        }
+      ],
+      "weft": [
+        {
+          "den": "535",
+          "ql": "10 vsf",
+          "pk": "26",
+          "wa": "10.0",
+          "pr": "234"
+        },
+        {
+          "den": "178",
+          "ql": "30 vsf",
+          "pk": "17",
+          "wa": "10.0",
+          "pr": "250"
+        }
+      ],
+      "width": "64",
+      "flag": "new",
+      "unit": "Unit-1"
+    },
+    {
+      "qual": "Weaving (0.250/pick)   Rs 14",
+      "material": "Other",
+      "width": "66",
+      "reed": "reed 00",
+      "pdate": "12",
+      "weaving": "0.250",
+      "loomrev": "0",
+      "oh": "0",
+      "sale": "64.00",
+      "disc": "3.0",
+      "otherinc": "0",
+      "rpm": "950",
+      "widths": "1",
+      "eff": "95",
+      "hrs": "24",
+      "looms": "1",
+      "reedcm": "190",
+      "jat": "JAT810",
+      "qty": "10000",
+      "warp": [
+        {
+          "den": "20",
+          "ql": "20 NYLON MONO SD",
+          "en": "8544",
+          "wa": "10.0",
+          "pr": "285.0"
+        }
+      ],
+      "weft": [
+        {
+          "den": "335",
+          "ql": "16 VSF",
+          "pk": "56",
+          "wa": "10.0",
+          "pr": "236.0"
+        }
+      ],
+      "flag": "new",
+      "unit": "Unit-2"
+    },
+    {
+      "qual": "vatican pv checks (unit-1)",
+      "material": "Other",
+      "width": "64",
+      "reed": "80/3",
+      "pdate": "14-08-26",
+      "qty": "10000",
+      "weaving": "0.15",
+      "sale": "40.50",
+      "disc": "3",
+      "otherinc": "0",
+      "loomrev": "0",
+      "oh": "0",
+      "rpm": "750",
+      "widths": "1",
+      "eff": "90",
+      "hrs": "24",
+      "looms": "1",
+      "reedcm": "190",
+      "jat": "JAT810",
+      "warp": [
+        {
+          "den": "20",
+          "ql": "20 sd mono",
+          "en": "7620",
+          "wa": "10",
+          "pr": "180"
+        }
+      ],
+      "weft": [
+        {
+          "den": "178",
+          "ql": "30 vsf",
+          "pk": "19",
+          "wa": "10",
+          "pr": "250"
+        },
+        {
+          "den": "535",
+          "ql": "10 vsf",
+          "pk": "26",
+          "wa": "10",
+          "pr": "234"
+        }
+      ],
+      "flag": "new",
+      "unit": "Unit-1"
+    },
+    {
+      "qual": "NATURAL CRAPE 70",
+      "material": "Viscose",
+      "width": "64",
+      "reed": "",
+      "pdate": "",
+      "qty": "10000",
+      "weaving": "0.25",
+      "sale": "105",
+      "disc": "5",
+      "otherinc": "0",
+      "loomrev": "0",
+      "oh": "0",
+      "rpm": "1000",
+      "widths": "1",
+      "eff": "90",
+      "hrs": "24",
+      "looms": "1",
+      "reedcm": "190",
+      "jat": "JAT810",
+      "warp": [
+        {
+          "den": "60",
+          "ql": "60/24 sized",
+          "en": "9000",
+          "wa": "10",
+          "pr": "737"
+        }
+      ],
+      "weft": [
+        {
+          "den": "63",
+          "ql": "60/24 1650 tpm",
+          "pk": "80",
+          "wa": "10",
+          "pr": "737"
+        }
+      ],
+      "flag": "new",
+      "unit": "Unit-2"
+    },
+    {
+      "qual": "GLASS BIG 64",
+      "material": "Viscose",
+      "width": "64",
+      "reed": "88/2",
+      "pdate": "18-08-26",
+      "qty": "10000",
+      "weaving": "0.25",
+      "sale": "84",
+      "disc": "5",
+      "otherinc": "0",
+      "loomrev": "0",
+      "oh": "0",
+      "rpm": "1000",
+      "widths": "1",
+      "eff": "90",
+      "hrs": "24",
+      "looms": "1",
+      "reedcm": "190",
+      "jat": "JAT810",
+      "warp": [
+        {
+          "den": "60",
+          "ql": "60/24 sized",
+          "en": "5728",
+          "wa": "10",
+          "pr": "737"
+        }
+      ],
+      "weft": [
+        {
+          "den": "60",
+          "ql": "60/08 1100 tpm",
+          "pk": "80",
+          "wa": "10",
+          "pr": "780"
+        }
+      ],
+      "flag": "new",
+      "unit": "Unit-2"
+    },
+    {
+      "qual": "SOFIA SHANTOON",
+      "material": "Viscose",
+      "width": "45.5",
+      "reed": "80/2",
+      "pdate": "18-08-26",
+      "qty": "10000",
+      "weaving": "0.25",
+      "sale": "50",
+      "disc": "5",
+      "otherinc": "0",
+      "loomrev": "0",
+      "oh": "0",
+      "rpm": "650",
+      "widths": "2",
+      "eff": "90",
+      "hrs": "24",
+      "looms": "1",
+      "reedcm": "280",
+      "jat": "JAT810",
+      "warp": [
+        {
+          "den": "122",
+          "ql": "120/30 DULL SIZED",
+          "en": "3720",
+          "wa": "10",
+          "pr": "470.0"
+        }
+      ],
+      "weft": [
+        {
+          "den": "140",
+          "ql": "40 vsf",
+          "pk": "56",
+          "wa": "10",
+          "pr": "275"
+        }
+      ],
+      "flag": "new",
+      "unit": "Unit-2"
+    },
+    {
+      "qual": "GAJJI SILK 72\"",
+      "material": "Viscose",
+      "width": "74",
+      "reed": "80/5 ",
+      "pdate": "21/08/26",
+      "qty": "20000",
+      "weaving": "0.25",
+      "sale": "148",
+      "disc": "6",
+      "otherinc": "0",
+      "loomrev": "0",
+      "oh": "0",
+      "rpm": "950",
+      "widths": "1",
+      "eff": "90",
+      "hrs": "24",
+      "looms": "1",
+      "reedcm": "190",
+      "jat": "JAT810",
+      "warp": [
+        {
+          "den": "60",
+          "ql": "60/24 sized",
+          "en": "14744",
+          "wa": "10",
+          "pr": "737"
+        }
+      ],
+      "weft": [
+        {
+          "den": "89",
+          "ql": "60 ecovero",
+          "pk": "76",
+          "wa": "10",
+          "pr": "380"
+        }
+      ],
+      "flag": "new",
+      "unit": "Unit-2"
+    },
+    {
+      "qual": "mal satin (unit-1)",
+      "material": "Other",
+      "width": "64",
+      "reed": "80/5",
+      "pdate": "22-08-26",
+      "qty": "10000",
+      "weaving": "0.15",
+      "sale": "45",
+      "disc": "3",
+      "otherinc": "0",
+      "loomrev": "0",
+      "oh": "0",
+      "rpm": "750",
+      "widths": "1",
+      "eff": "90",
+      "hrs": "24",
+      "looms": "1",
+      "reedcm": "190",
+      "jat": "JAT810",
+      "warp": [
+        {
+          "den": "20",
+          "ql": "20 bright mono",
+          "en": "14400",
+          "wa": "10",
+          "pr": "205"
+        }
+      ],
+      "weft": [
+        {
+          "den": "89",
+          "ql": "60 syro",
+          "pk": "84",
+          "wa": "10",
+          "pr": "380"
+        }
+      ],
+      "flag": "new",
+      "unit": "Unit-1"
+    },
+    {
+      "qual": "GLASS HO PLAIN 64\"",
+      "material": "Viscose",
+      "width": "64.5",
+      "reed": "88",
+      "pdate": "31/08/26",
+      "qty": "10000",
+      "weaving": "0.25",
+      "sale": "85",
+      "disc": "5",
+      "otherinc": "0",
+      "loomrev": "0",
+      "oh": "0",
+      "rpm": "1000",
+      "widths": "1",
+      "eff": "90",
+      "hrs": "24",
+      "looms": "1",
+      "reedcm": "190",
+      "jat": "JAT810",
+      "warp": [
+        {
+          "den": "60",
+          "ql": "60/24 sized",
+          "en": "5780",
+          "wa": "10",
+          "pr": "737"
+        }
+      ],
+      "weft": [
+        {
+          "den": "60",
+          "ql": "60/08 1100 tpm",
+          "pk": "80",
+          "wa": "10",
+          "pr": "780"
+        }
+      ],
+      "flag": "new",
+      "unit": "Common"
+    },
+    {
+      "qual": "ROYAL MUSLIN 64",
+      "material": "Viscose",
+      "width": "64",
+      "reed": "80/2",
+      "pdate": "31/08/26",
+      "qty": "10000",
+      "weaving": "0.25",
+      "sale": "55.5",
+      "disc": "5",
+      "otherinc": "0",
+      "loomrev": "0",
+      "oh": "0",
+      "rpm": "800",
+      "widths": "1",
+      "eff": "90",
+      "hrs": "24",
+      "looms": "1",
+      "reedcm": "280",
+      "jat": "JAT810",
+      "warp": [
+        {
+          "den": "60",
+          "ql": "60/24 sized",
+          "en": "5200",
+          "wa": "10",
+          "pr": "737"
+        }
+      ],
+      "weft": [
+        {
+          "den": "135",
+          "ql": "40 vsf",
+          "pk": "51",
+          "wa": "10",
+          "pr": "275"
+        }
+      ],
+      "flag": "new",
+      "unit": "Common"
+    },
+    {
+      "qual": "PV IPL",
+      "material": "Other",
+      "width": "70",
+      "reed": "80/3",
+      "pdate": "31/08/26",
+      "qty": "1000",
+      "weaving": "0.25",
+      "sale": "46.5",
+      "disc": "3",
+      "otherinc": "0",
+      "loomrev": "0",
+      "oh": "0",
+      "rpm": "900",
+      "widths": "1",
+      "eff": "90",
+      "hrs": "24",
+      "looms": "1",
+      "reedcm": "190",
+      "jat": "JAT810",
+      "warp": [
+        {
+          "den": "20",
+          "ql": "20 sd mono",
+          "en": "8520",
+          "wa": "10",
+          "pr": "180"
+        }
+      ],
+      "weft": [
+        {
+          "den": "178",
+          "ql": "30 HT 32 TPI",
+          "pk": "64",
+          "wa": "10",
+          "pr": "280"
+        }
+      ],
+      "flag": "new",
+      "unit": "Common"
+    },
+    {
+      "qual": "TISSUE 49",
+      "material": "Viscose",
+      "width": "49",
+      "reed": "88/2",
+      "pdate": "31/08/26",
+      "qty": "10000",
+      "weaving": "0.25",
+      "sale": "64",
+      "disc": "5",
+      "otherinc": "0",
+      "loomrev": "0",
+      "oh": "0",
+      "rpm": "700",
+      "widths": "2",
+      "eff": "90",
+      "hrs": "24",
+      "looms": "1",
+      "reedcm": "280",
+      "jat": "JAT810",
+      "warp": [
+        {
+          "den": "60",
+          "ql": "60/24 sized",
+          "en": "4400",
+          "wa": "10",
+          "pr": "737"
+        }
+      ],
+      "weft": [
+        {
+          "den": "60",
+          "ql": "60/24 1100 tpm",
+          "pk": "37",
+          "wa": "10",
+          "pr": "730"
+        },
+        {
+          "den": "85",
+          "ql": "20 nylon jari",
+          "pk": "37",
+          "wa": "13",
+          "pr": "750"
+        }
+      ],
+      "flag": "new",
+      "unit": "Common"
+    },
+    {
+      "qual": "NATURAL SMALL",
+      "material": "Viscose",
+      "width": "52.5",
+      "reed": "88/3",
+      "pdate": "31/08/26",
+      "qty": "10000",
+      "weaving": "0.25",
+      "sale": "84",
+      "disc": "5",
+      "otherinc": "0",
+      "loomrev": "0",
+      "oh": "0",
+      "rpm": "750",
+      "widths": "2",
+      "eff": "92",
+      "hrs": "24",
+      "looms": "1",
+      "reedcm": "280",
+      "jat": "JAT810",
+      "warp": [
+        {
+          "den": "60",
+          "ql": "60/24 sized",
+          "en": "7194",
+          "wa": "10",
+          "pr": "737"
+        }
+      ],
+      "weft": [
+        {
+          "den": "63",
+          "ql": "60/24 1650 tpm",
+          "pk": "80",
+          "wa": "10",
+          "pr": "737"
+        }
+      ],
+      "flag": "new",
+      "unit": "Common"
+    },
+    {
+      "qual": "ho silk small",
+      "material": "Viscose",
+      "width": "50",
+      "reed": "88/2",
+      "pdate": "31/08/26",
+      "qty": "10000",
+      "weaving": "0.25",
+      "sale": "68",
+      "disc": "5",
+      "otherinc": "0",
+      "loomrev": "0",
+      "oh": "0",
+      "rpm": "700",
+      "widths": "2",
+      "eff": "93",
+      "hrs": "24",
+      "looms": "1",
+      "reedcm": "280",
+      "jat": "JAT810",
+      "warp": [
+        {
+          "den": "60",
+          "ql": "60/24 sized",
+          "en": "4488",
+          "wa": "10",
+          "pr": "737"
+        }
+      ],
+      "weft": [
+        {
+          "den": "60",
+          "ql": "60/08 1100 tpm",
+          "pk": "80",
+          "wa": "10",
+          "pr": "780"
+        }
+      ],
+      "flag": "new",
+      "unit": "Common"
+    }
+  ]
+}
